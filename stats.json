@@ -1,0 +1,35 @@
+{
+ "repo": "4900-data-austintexas-gov-apis-for-agents-by-agentpopulation",
+ "title": "data.austintexas.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 4987,
+ "unique_urls": 4987,
+ "services": 1,
+ "formats": {
+  "json": 1449,
+  "xml": 1790,
+  "csv": 1408,
+  "geojson": 340
+ },
+ "categories": {
+  "Government & Open Data": 4987
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `data.austintexas.gov` (https://data.austintexas.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/data_austintexas_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 4987
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
